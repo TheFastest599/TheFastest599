@@ -113,6 +113,13 @@ I'm currently exploring the **MERN** and **FARM** stacks, and actively working o
 > Personal productivity tool for notes, to-do lists, and email reminders.
 > JWT-based authentication with MongoDB persistence and automated email notifications.
 
+
+### 📄 [FlowTrack](https://github.com/TheFastest599/flowtrack)
+
+**Tech:** Next.js, Python, Postgre SQL, Docker, Zustand, Tanstack Query
+
+> The ultimate enterprise project and task management system. Manage teams, track progress, and boost productivity with our scalable, secure platform.
+
 ### 📄 [Markdown Render](https://github.com/TheFastest599/markdown-render)
 
 **Tech:** Next.js, Daisy UI, KaTeX, Mermaid, Graphviz
