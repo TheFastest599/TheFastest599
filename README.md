@@ -1,118 +1,218 @@
-# 👋 Hi, I'm Anirban Saha!
+<h1>👋 Hi, I'm Anirban Saha</h1>
 
-<img src="https://img.shields.io/badge/B.Tech-CSE-blue?style=flat-square" alt="B.Tech in CSE">
+<p>
+  <img src="https://img.shields.io/badge/B.Tech-CSE-blue?style=for-the-badge" alt="B.Tech in CSE" />
+  <img src="https://img.shields.io/badge/Location-India-2ea44f?style=for-the-badge" alt="Location India" />
+  <img src="https://komarev.com/ghpvc/?username=TheFastest599&style=for-the-badge&color=0e75b6" alt="Profile views" />
+</p>
 
-📍 **Bengal College of Engineering and Technology, Durgapur (2022–2026)**  
-📧 **Email**: [ribhusaha2003@gmail.com](mailto:ribhusaha2003@gmail.com)  
-🌐 **Portfolio**: [anirban-saha-portfolio.netlify.app](https://anirban-saha-portfolio.netlify.app)  
-🗒️ **Resume**: [link](https://drive.google.com/file/d/1LhihqYCPERpODCYLM6PKNVMWYQn3Vw7I/view?usp=sharing)  
-🔗 **GitHub**: [TheFastest599](https://github.com/TheFastest599)  
-🔗 **LinkedIn**: [anirban-saha-245640256](https://www.linkedin.com/in/anirban-saha-245640256)  
-🧠 **LeetCode**: [THEFASTEST599](https://leetcode.com/u/THEFASTEST599/)
-
-![](https://komarev.com/ghpvc/?username=TheFastest599&color=blue)
+<p>
+  <a href="mailto:ribhusaha2003@gmail.com"><img src="https://img.shields.io/badge/Email-ribhusaha2003%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://anirban-saha-portfolio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit-1f6feb?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/anirban-saha-245640256"><img src="https://img.shields.io/badge/LinkedIn-Anirban_Saha-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/THEFASTEST599/"><img src="https://img.shields.io/badge/LeetCode-THEFASTEST599-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://drive.google.com/file/d/1UXrc2HqDaln0oB2caVKJCW3XLDP5IgVZ/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-View-6f42c1?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+</p>
 
 ---
 
 ## 🚀 About Me
 
-Hey there! I'm **Anirban Saha**, a dedicated **Full Stack Developer Intern** at ZRC Media Network, specializing in Full stack applications. With a passion for problem-solving and technology, I excel in building scalable backend systems, intuitive frontend interfaces, and deploying high-performance web applications.
-
-Currently pursuing my B.Tech in Computer Science and Engineering, I'm actively involved in real-world projects, including travel booking platforms, multi-role marketplaces, and AI-driven platforms. As Web Lead at GDG On Campus BCET and Governor at Code Vision BCET, I contribute to developer communities and explore cutting-edge stacks like MERN and FARM.
-
-Let's connect and build something amazing together!
-
----
-
-## 🛠️ Technical Skills
-
-- **Languages:** Python, JavaScript, TypeScript, C, HTML, CSS
-- **Frameworks & Libraries:** FastAPI, Django, Flask, Node.js, Express.js, React.js, Next.js, Tailwind CSS, Bootstrap, Shadcn UI, TanStack Virtual, TanStack Query, Redux Toolkit, Zustand, WebSocket
-- **Databases:** PostgreSQL, MongoDB, MySQL, Redis
-- **Tools & Platforms:** Docker, Nginx, Git, GitHub, Firebase, Vercel, Postman, VS Code
+- AI Engineer Intern at **Ekam Apps (Ekam Internet LLP)**, focused on workflow automation and scalable solutions.
+- Experienced with high-performance full stack products, distributed systems, and real-time integrations.
+- Previously worked as Full Stack Developer Intern at **ZRC Media Network** and Python Developer Intern at **Meridian Voyage**.
+- Passionate about shipping practical products using modern stacks and solid backend architecture.
 
 ---
 
-## 💼 Experience
+## 🛠️ Tech Stack
 
-### 🧑‍💻 Full Stack Developer Intern — ZRC Media Network
-**Duration:** September 2025 – Present  
-**Work:**
-- Leading development of many complex MERN stack applications, including travel booking platforms with end-to-end trip management, admin controls, payment integrations, and analytics, alongside multi-role marketplaces featuring RBAC for multiple users with booking systems, availability management, and role-specific dashboards.
-- Architecting scalable MongoDB schemas, secure Express.js APIs with JWT authentication, RESTful contracts, and modular React architectures supporting rapid feature development and minimal regression risks.
-- Implementing optimized React component hierarchies, reusable UI libraries, access-controlled admin panels with RBAC, and performance-optimized deployment.
+### Languages
 
-### 🧑‍💻 Python Developer Intern — Meridian Voyage
-**Duration:** February 2025 – May 2025  
-**Work:**
-- Architected Django backend for US market stock data analytics platform with user/admin roles, authenticated dashboards, and enterprise-focused data ingestion workflows.
-- Designed and managed ETL pipelines for historical + real-time stock scraping, running across isolated VPS instances (scraper vs API server).
-- Fully Dockerized system with environment-specific scripts enabling frictionless dev/prod transitions, automated rebuilds, and reproducible deployments.
-- Rebuilt entire frontend from scratch using React+Vite, Redux, DaisyUI, code-splitting, lazy-loading, and preloading, replacing slow legacy vanilla React UI.
-- Created high-performance dashboards featuring complex charts, tables, filters, and streaming updates, achieving major speed and UX improvements.
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
+</p>
 
-🎥 **Internship Project Demo**: [Watch Demo](https://youtu.be/WlCMqtsla1k)
+### Frameworks and Libraries
+
+<p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Shadcn_UI-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/TanStack_Virtual-FF4154?style=flat-square" />
+  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zustand-5A4A3A?style=flat-square" />
+  <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socket.io&logoColor=white" />
+</p>
+
+### Databases and Tools
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
+</p>
 
 ---
 
-## 🚀 Projects
+## 💼 Experience Highlights
 
-### 📄 [FlowTrack](https://github.com/TheFastest599/flowtrack)
+### 🧠 AI Engineer Intern - Ekam Apps (Ekam Internet LLP)
 
-**Tech:** Next.js, FastAPI, PostgreSQL, Docker
+**March 2025 - Present**
 
-> Enterprise project and task management system with Kanban boards, timelines, operations, activity logs, and reporting dashboards. Achieved sub-1s loads via Next.js SSR and cache optimization; FastAPI endpoints maintain <200ms latency. Implemented secure RBAC, session management, and Dockerized deployment.
+- Built AI-powered workflow automation tools and scalable solutions using modern tech stacks, including no-code and low-code workflows.
+- Worked remotely with FastAPI, Python, Node.js, Next.js, and React.js across internal and client projects.
 
-### 🌐 DOST-MCP (Ongoing)
+### 🧑‍💻 Full Stack Developer Intern - ZRC Media Network
 
-**Tech:** FastAPI, LangGraph, Electron, React, Redis
+**September 2025 - December 2025**
 
-> Distributed MCP architecture for multi-tool execution, secure communication, and orchestrated workflows across local/remote services. Implemented local stdio server for Windows automation and remote HTTP server integrating Gmail, Calendar, Stocks, Weather, Spotify, and custom APIs with Redis OAuth. Created Electron+React desktop client for diagram rendering, tool chaining, and advanced operations.
+- Developed MERN applications with RBAC, payment integration, and performance optimization for travel booking and marketplace platforms.
+- Built RESTful APIs with JWT authentication, modular React components, and MongoDB schemas for user management and transactions.
 
-### 📄 [Axiom Pulse Clone](https://github.com/TheFastest599/Axiom-Pulse-Page-Clone)
+### 🐍 Python Developer Intern - Meridian Voyage
 
-**Tech:** React, Next.js, TypeScript, Redux, WebSocket
+**February 2025 - May 2025**
 
-> Real-time token tracking platform replicating Axiom Pulse with three-column lifecycle stages, WebSocket updates, and intelligent scoring. Achieved 95+ Lighthouse scores using virtual scrolling, memoized Redux selectors, and optimized rendering for 90+ tokens with delta synchronization. Implemented full-stack architecture with Next.js frontend and Express/WebSocket backend, deployed on Vercel with responsive layouts, TypeScript, and modern React patterns.
+- Built Django backend for stock analytics with ETL pipelines, Docker containerization, and interactive dashboards.
+- Migrated frontend to a modern React stack with lazy loading, configured Nginx reverse proxy, and deployed on VPS instances.
 
-### 📦 [ParcelPro](https://github.com/TheFastest599/ParcelPro)
+---
 
-**Tech:** MERN, Tailwind CSS
+## 🌟 Featured Projects
 
-> Production-ready courier system with four roles (user, admin, driver, agent) and strict permission-based flows. Implemented real-time shipment tracking with status transitions, route updates, and automated email notifications. Optimized MERN deployment on Render for low-latency performance and scalability under traffic.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 DOST-MCP
+
+**FastAPI, LangGraph, Electron, React, Redis**
+
+Distributed MCP architecture with local and remote tool orchestration, OAuth2 integrations, Redis-backed token management, and desktop flow visualization.
+
+[GitHub](https://github.com/assistantdost/dost)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Resumable Agentic Simulation Pipeline
+
+**Python, FastAPI, PostgreSQL, Redis, Next.js, LangGraph**
+
+Distributed simulation pipeline with resumable state machine, queue-based workers, recovery-safe leases, and real-time monitoring UX.
+
+[GitHub](https://github.com/TheFastest599/Resumable-Agentic-Simulation-Pipeline)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 📄 FlowTrack
+
+**Next.js, FastAPI, PostgreSQL, Docker**
+
+Kanban project management platform with SSR, secure session flows, SQLAlchemy-powered APIs, and deployment-ready architecture.
+
+[GitHub](https://github.com/TheFastest599/flowtrack) | [Live](https://flowtrack-one.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 Axiom Pulse Clone
+
+**React, Next.js, TypeScript, Redux, WebSocket**
+
+Real-time token tracking UI with WebSocket deltas, virtualized lists, memoized selectors, and high Lighthouse performance.
+
+[GitHub](https://github.com/TheFastest599/Axiom-Pulse-Page-Clone) | [Live](https://axiom-pulse-clone-trade.vercel.app)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 📦 ParcelPro
+
+**MERN, Tailwind CSS**
+
+Courier management system for Admin, User, Driver, and Agent roles with state-driven shipment transitions and email notifications.
+
+[GitHub](https://github.com/TheFastest599/ParcelPro) | [Live](https://parcelpro.onrender.com)
+
+</td>
+<td width="50%" valign="top">
 
 ### 🌍 MyCoordiName (Ongoing)
 
-**Tech:** React, FastAPI, PostgreSQL, Redis
+**React, FastAPI, PostgreSQL, Redis**
 
-> Geospatial platform converting coordinates to unique 4-word identifiers across ~13T-cell grid. Developed geocoding, reverse-geocoding, and bidirectional transformations with Redis caching for sub-100ms lookups. Implemented Google Login, email infrastructure, rate-limited APIs, and production-grade optimizations.
+Geospatial addressing engine converting coordinates to unique 4-word identities with fast caching and secure API layers.
 
-### 📄 [Markdown Render](https://github.com/TheFastest599/markdown-render)
+</td>
+</tr>
 
-**Tech:** Next.js, Daisy UI, KaTeX, Mermaid, Graphviz
+<tr>
+<td width="50%" valign="top">
 
-> Dedicated Markdown reader supporting LaTeX/math formulas, diagrams, syntax highlighting for 200+ languages, persistent reading sessions, and PDF export. Optimized for distraction-free reading of notes, research papers, and documentation.
+### 📄 Markdown Render
 
-🎥 **MERN Projects Demo**: [Watch Demo](https://youtu.be/qgnsKX2Wa_8)
-🎥 **Internship Project Demo**: [Watch Demo](https://youtu.be/WlCMqtsla1k)
+**Next.js, Tailwind CSS, KaTeX**
+
+Markdown reader with GFM support, syntax highlighting, Mermaid diagrams, KaTeX formulas, and PDF export.
+
+[GitHub](https://github.com/TheFastest599/markdown-render) | [Live](https://markdownrender.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎯 Community Impact
+
+- Web Lead, GDG On Campus BCET
+- Governor, Code Vision BCET
+
+Consistently active in developer communities through mentoring, events, and technical collaboration.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 📈 GitHub Stats
+## 📈 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=TheFastest599&show_icons=true&theme=radical&cache_seconds=0" width="48%">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=TheFastest599&layout=compact&theme=radical&langs_count=8&cache_seconds=0" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=TheFastest599&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=0" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=TheFastest599&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=0" width="48%" />
 </p>
-
-
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TheFastest599&theme=react-dark&area=true&hide_border=true">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TheFastest599&theme=tokyo-night&area=true&hide_border=true" width="98%" />
 </p>
-
-
-
 
 ---
 
@@ -120,18 +220,13 @@ Let's connect and build something amazing together!
 
 <p align="center">
   <a href="https://leetcode.com/u/THEFASTEST599/">
-    <img src="https://leetcard.jacoblin.cool/THEFASTEST599?theme=dark&font=Baloo%202&ext=heatmap">
+    <img src="https://leetcard.jacoblin.cool/THEFASTEST599?theme=dark&font=Baloo%202&ext=heatmap" alt="LeetCode card" />
   </a>
 </p>
 
 ---
 
-## 🎯 Roles & Communities
-
-- 🧑‍💻 **Web Lead**, GDG On Campus BCET *(Sep 2024 – Present)*  
-- 🧠 **Governor**, Code Vision BCET *(Aug 2025 – Present)*  
-
----
-
-🌱 _Open to collaboration, internships, and innovative ideas_  
-💬 _Feel free to connect — let’s build together!_
+<p align="center">
+  🌱 Open to collaborations, internships, and impactful product builds.<br/>
+  💬 Let’s connect and build something meaningful together.
+</p>
