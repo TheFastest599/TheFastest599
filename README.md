@@ -1,3 +1,4 @@
+
 <h1>👋 Hi, I'm Anirban Saha</h1>
 
 <p>
@@ -18,9 +19,9 @@
 
 ## 🚀 About Me
 
-- AI Engineer Intern at **Ekam Apps (Ekam Internet LLP)**, focused on workflow automation and scalable solutions.
+- Software Development Engineer 1 (SDE-1) at **miniOrange**.
 - Experienced with high-performance full stack products, distributed systems, and real-time integrations.
-- Previously worked as Full Stack Developer Intern at **ZRC Media Network** and Python Developer Intern at **Meridian Voyage**.
+- Previously interned at **Ekam Apps**, **ZRC Media Network**, and **Meridian Voyage**.
 - Passionate about shipping practical products using modern stacks and solid backend architecture.
 
 ---
@@ -77,9 +78,16 @@
 
 ## 💼 Experience Highlights
 
+### 💻 Software Development Engineer 1 (SDE-1) - miniOrange
+
+**November 2026 - Present** *(Intern: May 2026 - October 2026)*
+
+- Converted to full-time SDE-1 following a 6-month software engineering internship.
+- Designing, building, and shipping scalable production software with a focus on clean architecture and reliability.
+
 ### 🧠 AI Engineer Intern - Ekam Apps (Ekam Internet LLP)
 
-**March 2025 - Present**
+**March 2026 - April 2026**
 
 - Built AI-powered workflow automation tools and scalable solutions using modern tech stacks, including no-code and low-code workflows.
 - Worked remotely with FastAPI, Python, Node.js, Next.js, and React.js across internal and client projects.
@@ -227,6 +235,7 @@ Consistently active in developer communities through mentoring, events, and tech
 ---
 
 <p align="center">
-  🌱 Open to collaborations, internships, and impactful product builds.<br/>
+  🌱 Open to collaborations and impactful product builds.<br/>
   💬 Let’s connect and build something meaningful together.
 </p>
+
